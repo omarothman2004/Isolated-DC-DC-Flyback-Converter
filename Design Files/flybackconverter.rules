@@ -1,0 +1,138 @@
+
+(rules PCB freerouting.dsn
+  (snapAngle 
+    fortyfive_degree
+  )
+  (rule
+    (width 200.0)
+    (clearance 200.0)
+    (clearance 100.0 (type smd_to_turn_gap))
+    (clearance 50.0 (type smd))
+    (clearance 600.0 (type "PRI_SW,Default"))
+    (clearance 200.0 (type "PRI_SENSE,Default"))
+    (clearance 300.0 (type "PRI_PWR,Default"))
+    (clearance 300.0 (type "SEC_PWR,Default"))
+    (clearance 500.0 (type "board_edge"))
+  )
+  (padstack "Via[0-1]_600:300_um"
+    (shape
+      (circle F.Cu 600.0 0.0 0.0)
+    )
+    (shape
+      (circle B.Cu 600.0 0.0 0.0)
+    )
+    (attach off)
+  )
+  (padstack "Via[0-1]_800:400_um"
+    (shape
+      (circle F.Cu 800.0 0.0 0.0)
+    )
+    (shape
+      (circle B.Cu 800.0 0.0 0.0)
+    )
+    (attach off)
+  )
+  (via 
+    "Via[0-1]_600:300_um" "Via[0-1]_600:300_um" default
+  )
+  (via 
+    "Via[0-1]_800:400_um" "Via[0-1]_800:400_um" default
+  )
+  (via 
+    "Via[0-1]_600:300_um-PRI_SW,Default" "Via[0-1]_600:300_um" "PRI_SW,Default"
+  )
+  (via 
+    "Via[0-1]_800:400_um-PRI_SW,Default" "Via[0-1]_800:400_um" "PRI_SW,Default"
+  )
+  (via 
+    "Via[0-1]_600:300_um-PRI_SENSE,Default" "Via[0-1]_600:300_um" "PRI_SENSE,Default"
+  )
+  (via 
+    "Via[0-1]_800:400_um-PRI_SENSE,Default" "Via[0-1]_800:400_um" "PRI_SENSE,Default"
+  )
+  (via 
+    "Via[0-1]_600:300_um-PRI_PWR,Default" "Via[0-1]_600:300_um" "PRI_PWR,Default"
+  )
+  (via 
+    "Via[0-1]_800:400_um-PRI_PWR,Default" "Via[0-1]_800:400_um" "PRI_PWR,Default"
+  )
+  (via 
+    "Via[0-1]_600:300_um-SEC_PWR,Default" "Via[0-1]_600:300_um" "SEC_PWR,Default"
+  )
+  (via 
+    "Via[0-1]_800:400_um-SEC_PWR,Default" "Via[0-1]_800:400_um" "SEC_PWR,Default"
+  )
+  (viaRule
+    default "Via[0-1]_600:300_um"
+  )
+  (viaRule
+    default "Via[0-1]_600:300_um"
+  )
+  (viaRule
+    "PRI_SW,Default" "Via[0-1]_800:400_um-PRI_SW,Default"
+  )
+  (viaRule
+    "PRI_SENSE,Default" "Via[0-1]_600:300_um-PRI_SENSE,Default"
+  )
+  (viaRule
+    "PRI_PWR,Default" "Via[0-1]_800:400_um-PRI_PWR,Default"
+  )
+  (viaRule
+    "SEC_PWR,Default" "Via[0-1]_800:400_um-SEC_PWR,Default"
+  )
+  (class default
+    "unconnected-(T1-PRI_TAP-Pad2)" "unconnected-(T1-NC-Pad5)"
+    (clearance_class default)
+    (via_rule default)
+    (rule
+      (width 200.0)
+    )
+    (circuit 
+      (use_layer F.Cu B.Cu)
+    )
+  )
+  (class "PRI_SW,Default"
+    SW CLAMP
+    (clearance_class "PRI_SW,Default")
+    (via_rule "PRI_SW,Default")
+    (rule
+      (width 800.0)
+    )
+    (circuit 
+      (use_layer F.Cu B.Cu)
+    )
+  )
+  (class "PRI_SENSE,Default"
+    EN RFB
+    (clearance_class "PRI_SENSE,Default")
+    (via_rule "PRI_SENSE,Default")
+    (rule
+      (width 250.0)
+    )
+    (circuit 
+      (use_layer F.Cu B.Cu)
+    )
+  )
+  (class "PRI_PWR,Default"
+    "PRI_GND" IN
+    (clearance_class "PRI_PWR,Default")
+    (via_rule "PRI_PWR,Default")
+    (rule
+      (width 800.0)
+    )
+    (circuit 
+      (use_layer F.Cu B.Cu)
+    )
+  )
+  (class "SEC_PWR,Default"
+    "SEC_GND" VOUT+ "SEC_SW"
+    (clearance_class "SEC_PWR,Default")
+    (via_rule "SEC_PWR,Default")
+    (rule
+      (width 1200.0)
+    )
+    (circuit 
+      (use_layer F.Cu B.Cu)
+    )
+  )
+)

@@ -1,17 +1,6 @@
 # KiCad per-user and temporary files
 *.kicad_prl
-*-backups/
-*.kicad_pcb-bak
-*.kicad_sch-bak
-*.bak
 *.lck
-~*
-_autosave-*
 fp-info-cache
-\#auto_saved_files\#
-
-# Operating system files
-.DS_Store
-Thumbs.db
-desktop.ini
 .history/
+_autosave-*

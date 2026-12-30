@@ -1,0 +1,56 @@
+** Drc report for LT8300 Flyback Converter.kicad_pcb **
+** Created on 2026-12-30T22:02:49 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 12 DRC violations **
+[lib_footprint_mismatch]: Footprint 'R_0805_2012Metric' does not match copy in library 'Resistor_SMD'
+    Local override; warning
+    @(165.4575 mm, 89.7636 mm): Footprint R2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Flyback'
+    Local override; warning
+    @(147.3152 mm, 92.4768 mm): Footprint T1
+[lib_footprint_mismatch]: Footprint 'C_1210_3225Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(136.5250 mm, 88.4410 mm): Footprint C3
+[lib_footprint_mismatch]: Footprint 'R_0805_2012Metric' does not match copy in library 'Resistor_SMD'
+    Local override; warning
+    @(165.3559 mm, 86.8680 mm): Footprint R1
+[lib_footprint_mismatch]: Footprint 'R_0805_2012Metric' does not match copy in library 'Resistor_SMD'
+    Local override; warning
+    @(156.1982 mm, 92.4006 mm): Footprint R3
+[lib_footprint_mismatch]: Footprint 'C_1210_3225Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(131.6482 mm, 88.3648 mm): Footprint C4
+[lib_footprint_mismatch]: Footprint 'C_1210_3225Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(158.1386 mm, 87.2490 mm): Footprint C1
+[lib_footprint_mismatch]: Footprint 'TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal' does not match copy in library 'TerminalBlock_Phoenix'
+    Local override; warning
+    @(173.9392 mm, 94.9452 mm): Footprint J1
+[lib_footprint_mismatch]: Footprint 'TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal' does not match copy in library 'TerminalBlock_Phoenix'
+    Local override; warning
+    @(123.3470 mm, 88.1588 mm): Footprint J2
+[lib_footprint_mismatch]: Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(164.2262 mm, 92.8370 mm): Footprint C2
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1250 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(174.8790 mm, 99.2378 mm): PCB text 'VIN' on F.Silkscreen
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1250 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(123.1900 mm, 97.4344 mm): PCB text 'VOUT' on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - PTH inside courtyard
+    - NPTH inside courtyard
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

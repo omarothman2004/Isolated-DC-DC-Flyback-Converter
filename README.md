@@ -4,9 +4,9 @@ A 2-layer, isolated DC-DC converter that turns a 12–50 V input into 5 V. The o
 
 **Status:** final checks before manufacture. Not yet built or tested, so the performance figures below are calculated, not measured.
 
-> **Known issue:** in the current PCB file, the `PRI_GND` text is beside the `IN` screw on J1. Connecting an input by that label would reverse the supply. Follow the [Connections](#connections) table. Gerbers will be added once the label is corrected.
+> **Known issue:** in the current PCB file and gerbers, the `PRI_GND` text is beside the `IN` screw on J1. Connecting an input by that label would reverse the supply. Follow the [Connections](#connections) table. **Do not order from the gerbers in this repository until the label is corrected.**
 
-![Schematic](images/schematic.png)
+See the [schematic PDF](Design%20Files/flybackconverter_rev2.pdf).
 
 ## Specification
 
@@ -47,20 +47,23 @@ Test points: TP1 `IN`, TP2 `PRI_GND`, TP4 `VOUT+`, TP5 `SEC_GND`. There is no TP
 
 ## Documentation
 
-- [Design notes](docs/design-notes.md): calculations, component choices and layout rules
-- [Test plan](docs/test-plan.md): first power-up using a bench supply and multimeter
-- [Manufacturing](docs/manufacturing.md): JLCPCB settings, parts and checks
-- [Changelog](docs/changelog.md): what changed from Rev A and why
+- [Design notes](Docs/design-notes.md): calculations, component choices and layout rules
+- [Test plan](Docs/test-plan.md): first power-up using a bench supply and multimeter
+- [Manufacturing](Docs/manufacturing.md): JLCPCB settings, parts and checks
+- [Changelog](Docs/changelog.md): what changed from Rev A and why
 
 ## Repository structure
 
 | Folder | Contents |
 |---|---|
-| `kicad/` | KiCad project, schematic and PCB, with the custom T1 symbol and footprint in `libraries/` |
-| `production/` | BOM with JLCPCB part numbers |
-| `docs/` | Design documentation and the [schematic PDF](docs/schematic.pdf) |
-| `images/` | Schematic image and silkscreen logo |
+| `Design Files/` | KiCad project, schematic and PCB, schematic PDFs, netlist, BOM and autorouter files |
+| `Design Files/production/` | Gerbers, placement file, netlist and BOMs. Use `LT8300_Flyback_JLCPCB_BOM.csv` for assembly, because it has the part numbers |
+| `Design Files/LT8300_Flyback_RevA-backups/` | KiCad backups of Rev A, kept for reference only. Do not manufacture from them |
+| `Docs/` | Design documentation and DRC reports |
+| `Silkscreen/` | Logo used on the board |
+| `Plugins/` | KiCad plugins used, by their own authors |
+| `CAD/`, `3D Renders/` | Empty for now |
 
 ## Tools
 
-Designed in KiCad 10. Open `kicad/LT8300 Flyback Converter.kicad_pro`. See [LICENSE](LICENSE) for terms of use.
+Designed in KiCad 10. Open `Design Files/LT8300 Flyback Converter.kicad_pro`. See [LICENSE](LICENSE) for terms of use.

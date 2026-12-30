@@ -1,0 +1,86 @@
+ERC report (2026-08-23T20:59:17+0100, Encoding UTF8)
+
+***** Sheet /
+[unannotated]: Item not annotated: CSNUB?
+    ; error
+    @(1850 mils, 4000 mils): Symbol CSNUB [cap]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(1150 mils, 4400 mils): Symbol #GND000 Pin  [Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(4200 mils, 3850 mils): Symbol T1 Pin 5 [5, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(4200 mils, 4350 mils): Symbol T1 Pin 3 [3, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(4200 mils, 4750 mils): Symbol T1 Pin 4 [4, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(5000 mils, 4500 mils): Symbol T1 Pin 6 [6, Passive, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(6200 mils, 5300 mils): Symbol #PWR02 Pin 1 [Power input, Line]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'ltspice'
+    ; warning
+    @(1150 mils, 3950 mils): Symbol V1 [voltage]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'ltspice'
+    ; warning
+    @(1850 mils, 4000 mils): Symbol CSNUB [cap]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'ltspice'
+    ; warning
+    @(1600 mils, 4150 mils): Symbol RSNUB [res]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'ltspice'
+    ; warning
+    @(1150 mils, 4400 mils): Symbol #GND000 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'ltspice'
+    ; warning
+    @(1500 mils, 4500 mils): Symbol R1 [res]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'ltspice'
+    ; warning
+    @(2650 mils, 4050 mils): Symbol DSNUB [diode]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'ltspice'
+    ; warning
+    @(1500 mils, 4900 mils): Symbol R2 [res]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'ltspice'
+    ; warning
+    @(2250 mils, 4650 mils): Symbol U1 [PowerProducts/LT8300]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'ltspice'
+    ; warning
+    @(2250 mils, 5100 mils): Symbol #GND001 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'ltspice'
+    ; warning
+    @(3400 mils, 4500 mils): Symbol R3 [res]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'ltspice'
+    ; warning
+    @(1550 mils, 5650 mils): Symbol #GND002 [GND]
+[multiple_net_names]: Both PRI_GND and 0 are attached to the same items; PRI_GND will be used in the netlist
+    ; warning
+    @(1550 mils, 5400 mils): Global Label 'PRI_GND'
+    @(1550 mils, 5650 mils): Symbol #GND002 Pin  [Power input, Line]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Transformer_SMD_Wurth'.
+    ; warning
+    @(4600 mils, 4100 mils): Symbol T1 [EPQ13_6389_10PINS_750318525]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'ltspice'
+    ; warning
+    @(5150 mils, 4150 mils): Symbol D1 [schottky]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'ltspice'
+    ; warning
+    @(5550 mils, 4650 mils): Symbol C1 [cap]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'ltspice'
+    ; warning
+    @(5900 mils, 4650 mils): Symbol C2 [cap]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'ltspice'
+    ; warning
+    @(6150 mils, 4550 mils): Symbol RLOAD [res]
+[multiple_net_names]: Both SEC_GND and VOUT- are attached to the same items; SEC_GND will be used in the netlist
+    ; warning
+    @(6200 mils, 5250 mils): Global Label 'SEC_GND'
+    @(5800 mils, 5200 mils): Global Label 'VOUT-'
+[same_local_global_label]: Local and global labels have same name
+    ; warning
+    @(6200 mils, 5250 mils): Global Label 'SEC_GND'
+    @(5150 mils, 3700 mils): Label 'SEC_GND'
+
+ ** ERC messages: 26  Errors 7  Warnings 19

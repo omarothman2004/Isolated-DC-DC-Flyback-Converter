@@ -1,0 +1,2233 @@
+(export
+	(version "E")
+	(design
+		(source "D:\\Electronics\\KICAD\\Flyback-Based SMPS\\Project Files\\LT8300_Flyback_RevA.kicad_sch")
+		(date "2026-12-30T19:46:52")
+		(tool "Eeschema 10.0.7")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "5V, Isolated, DC-DC Flyback Converter")
+				(company "Omar Othman")
+				(rev "1")
+				(date "2026-12-30")
+				(source "LT8300_Flyback_RevA.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "47u")
+			(footprint "Capacitor_SMD:C_1210_3225Metric")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1210_3225Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "LT8300_Flyback_RevA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LT8300_Flyback_RevA.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ee0bb2a9-7937-4440-90d5-34ba07e42d0f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "47n")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "LT8300_Flyback_RevA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LT8300_Flyback_RevA.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f83697ad-560a-486b-b05b-3c4996653798")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "47µ")
+			(footprint "Capacitor_SMD:C_1210_3225Metric")
+			(fields
+				(field
+					(name "Sim.Device") "C")
+				(field
+					(name "Sim.Params") "C=47µ")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1210_3225Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "ltspice")
+				(part "cap")
+				(description "")
+			)
+			(property
+				(name "Sim.Device")
+				(value "C")
+			)
+			(property
+				(name "Sim.Params")
+				(value "C=47µ")
+			)
+			(property
+				(name "Sheetname")
+				(value "LT8300_Flyback_RevA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LT8300_Flyback_RevA.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "22d0dfd4-e245-4b34-aa6b-431cb555d2a2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "47µ")
+			(footprint "Capacitor_SMD:C_1210_3225Metric")
+			(fields
+				(field
+					(name "Sim.Device") "C")
+				(field
+					(name "Sim.Params") "C=47µ")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1210_3225Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "ltspice")
+				(part "cap")
+				(description "")
+			)
+			(property
+				(name "Sim.Device")
+				(value "C")
+			)
+			(property
+				(name "Sim.Params")
+				(value "C=47µ")
+			)
+			(property
+				(name "Sheetname")
+				(value "LT8300_Flyback_RevA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LT8300_Flyback_RevA.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a5561738-e1e1-4588-92a7-b3f6963eefcd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "CSNUB1")
+			(value "0.001µ")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "Sim.Device") "C")
+				(field
+					(name "Sim.Params") "C=0.001µ")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "ltspice")
+				(part "cap")
+				(description "")
+			)
+			(property
+				(name "Sim.Device")
+				(value "C")
+			)
+			(property
+				(name "Sim.Params")
+				(value "C=0.001µ")
+			)
+			(property
+				(name "Sheetname")
+				(value "LT8300_Flyback_RevA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LT8300_Flyback_RevA.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d85dfede-d7dd-4540-b464-c351fbd6253d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "MBRS1100")
+			(footprint "Diode_SMD:D_SMB")
+			(fields
+				(field
+					(name "Sim.Device") "SPICE")
+				(field
+					(name "Sim.Params") "model=\"MBRS1100\"")
+				(field
+					(name "Footprint") "Diode_SMD:D_SMB")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "ltspice")
+				(part "schottky")
+				(description "")
+			)
+			(property
+				(name "Sim.Device")
+				(value "SPICE")
+			)
+			(property
+				(name "Sim.Params")
+				(value "model=\"MBRS1100\"")
+			)
+			(property
+				(name "Sheetname")
+				(value "LT8300_Flyback_RevA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LT8300_Flyback_RevA.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4ee37bc4-289f-4b70-921c-5a218c75b07f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "DSNUB1")
+			(value "1N4148")
+			(footprint "Diode_SMD:D_SOD-123")
+			(fields
+				(field
+					(name "Sim.Device") "SPICE")
+				(field
+					(name "Sim.Params") "model=\"1N4148\"")
+				(field
+					(name "Footprint") "Diode_SMD:D_SOD-123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "ltspice")
+				(part "diode")
+				(description "")
+			)
+			(property
+				(name "Sim.Device")
+				(value "SPICE")
+			)
+			(property
+				(name "Sim.Params")
+				(value "model=\"1N4148\"")
+			)
+			(property
+				(name "Sheetname")
+				(value "LT8300_Flyback_RevA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LT8300_Flyback_RevA.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5b6d1746-fff0-47da-b0cf-cb880eeb1498")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "Input")
+			(footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal")
+			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(fields
+				(field
+					(name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x02")
+				(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "LT8300_Flyback_RevA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LT8300_Flyback_RevA.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "570ada4f-ace6-4c98-87e7-ce89265f7437")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "Output")
+			(footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal")
+			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(fields
+				(field
+					(name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x02")
+				(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "LT8300_Flyback_RevA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LT8300_Flyback_RevA.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "38b94fc0-d677-4b7f-859b-a6fc2b062c7c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L_EMI_1")
+			(value "5n")
+			(footprint "Inductor_SMD:L_0805_2012Metric")
+			(description "Inductor")
+			(fields
+				(field
+					(name "Footprint") "Inductor_SMD:L_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Inductor")
+			)
+			(libsource
+				(lib "Device")
+				(part "L")
+				(description "Inductor")
+			)
+			(property
+				(name "Sheetname")
+				(value "LT8300_Flyback_RevA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LT8300_Flyback_RevA.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "inductor choke coil reactor magnetic")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Choke_* *Coil* Inductor_* L_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "46af9147-2c35-41ce-8b98-4ac4b0da0530")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "1M")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(fields
+				(field
+					(name "Sim.Device") "R")
+				(field
+					(name "Sim.Params") "R=1M")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "ltspice")
+				(part "res")
+				(description "")
+			)
+			(property
+				(name "Sim.Device")
+				(value "R")
+			)
+			(property
+				(name "Sim.Params")
+				(value "R=1M")
+			)
+			(property
+				(name "Sheetname")
+				(value "LT8300_Flyback_RevA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LT8300_Flyback_RevA.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "78dc344d-2f60-45f3-9979-973d5acff1cb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "40.2K")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(fields
+				(field
+					(name "Sim.Device") "R")
+				(field
+					(name "Sim.Params") "R=40.2K")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "ltspice")
+				(part "res")
+				(description "")
+			)
+			(property
+				(name "Sim.Device")
+				(value "R")
+			)
+			(property
+				(name "Sim.Params")
+				(value "R=40.2K")
+			)
+			(property
+				(name "Sheetname")
+				(value "LT8300_Flyback_RevA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LT8300_Flyback_RevA.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cbfbf864-34e6-4b88-8720-14e5845f96c0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "1M")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(fields
+				(field
+					(name "Sim.Device") "R")
+				(field
+					(name "Sim.Params") "R=1M")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "ltspice")
+				(part "res")
+				(description "")
+			)
+			(property
+				(name "Sim.Device")
+				(value "R")
+			)
+			(property
+				(name "Sim.Params")
+				(value "R=1M")
+			)
+			(property
+				(name "Sheetname")
+				(value "LT8300_Flyback_RevA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LT8300_Flyback_RevA.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "af8b9e31-bb33-47d2-a417-9c073700e57f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "RLOAD1")
+			(value "16")
+			(footprint "Resistor_SMD:R_2512_6332Metric")
+			(fields
+				(field
+					(name "Sim.Device") "R")
+				(field
+					(name "Sim.Params") "R=16")
+				(field
+					(name "Footprint") "Resistor_SMD:R_2512_6332Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "ltspice")
+				(part "res")
+				(description "")
+			)
+			(property
+				(name "Sim.Device")
+				(value "R")
+			)
+			(property
+				(name "Sim.Params")
+				(value "R=16")
+			)
+			(property
+				(name "Sheetname")
+				(value "LT8300_Flyback_RevA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LT8300_Flyback_RevA.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f628117b-46f4-456a-856a-ffaddefdd744")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "RSNUB1")
+			(value "10K")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(fields
+				(field
+					(name "Sim.Device") "R")
+				(field
+					(name "Sim.Params") "R=10K")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "ltspice")
+				(part "res")
+				(description "")
+			)
+			(property
+				(name "Sim.Device")
+				(value "R")
+			)
+			(property
+				(name "Sim.Params")
+				(value "R=10K")
+			)
+			(property
+				(name "Sheetname")
+				(value "LT8300_Flyback_RevA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LT8300_Flyback_RevA.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4d722c70-392c-4fd1-b071-58e3be6965dd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "T1")
+			(value "EPQ13_6389_10PINS_750318525")
+			(footprint "Transformer_SMD_Wurth:T_Wurth_WE-FLYTI-EPQ13_6389_10PINS")
+			(datasheet "https://www.we-online.com/catalog/datasheet/750318525.pdf?ki")
+			(description "Flyback Transformers")
+			(fields
+				(field
+					(name "Manufacturer") "Wurth Elektronik")
+				(field
+					(name "Manufacturer URL") "https://www.we-online.com")
+				(field
+					(name "Created Date") "20251224")
+				(field
+					(name "Series") "WE-FLYTI")
+				(field
+					(name "Part Number") "750318525")
+				(field
+					(name "Size") "EPQ13_6389_10PINS")
+				(field
+					(name "Mounting Technology") "SMT")
+				(field
+					(name "VIN") "36 - 57 V (DC)")
+				(field
+					(name "VOut1 (V)") "5.0")
+				(field
+					(name "IOut1 (mA)") "2400")
+				(field
+					(name "VOut2 (V)") "–")
+				(field
+					(name "IOut2 (mA)") "–")
+				(field
+					(name "VOut3 (V)") "–")
+				(field
+					(name "IOut3 (mA)") "–")
+				(field
+					(name "Vaux (V)") "10.5")
+				(field
+					(name "L (uH)") "150.0")
+				(field
+					(name "n") "6:1:1:2.25")
+				(field
+					(name "ISAT (A)") "1.5")
+				(field
+					(name "LS (nH)") "1000")
+				(field
+					(name "VT (V (AC))") "1500")
+				(field
+					(name "Footprint") "Transformer_SMD_Wurth:T_Wurth_WE-FLYTI-EPQ13_6389_10PINS")
+				(field
+					(name "Datasheet") "https://www.we-online.com/catalog/datasheet/750318525.pdf?ki")
+				(field
+					(name "Description") "Flyback Transformers")
+			)
+			(libsource
+				(lib "Transformer_Wurth_WE-FLYTI")
+				(part "EPQ13_6389_10PINS_750318525")
+				(description "Flyback Transformers")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Wurth Elektronik")
+			)
+			(property
+				(name "Manufacturer URL")
+				(value "https://www.we-online.com")
+			)
+			(property
+				(name "Created Date")
+				(value "20251224")
+			)
+			(property
+				(name "Series")
+				(value "WE-FLYTI")
+			)
+			(property
+				(name "Part Number")
+				(value "750318525")
+			)
+			(property
+				(name "Size")
+				(value "EPQ13_6389_10PINS")
+			)
+			(property
+				(name "Mounting Technology")
+				(value "SMT")
+			)
+			(property
+				(name "VIN")
+				(value "36 - 57 V (DC)")
+			)
+			(property
+				(name "VOut1 (V)")
+				(value "5.0")
+			)
+			(property
+				(name "IOut1 (mA)")
+				(value "2400")
+			)
+			(property
+				(name "VOut2 (V)")
+				(value "–")
+			)
+			(property
+				(name "IOut2 (mA)")
+				(value "–")
+			)
+			(property
+				(name "VOut3 (V)")
+				(value "–")
+			)
+			(property
+				(name "IOut3 (mA)")
+				(value "–")
+			)
+			(property
+				(name "Vaux (V)")
+				(value "10.5")
+			)
+			(property
+				(name "L (uH)")
+				(value "150.0")
+			)
+			(property
+				(name "n")
+				(value "6:1:1:2.25")
+			)
+			(property
+				(name "ISAT (A)")
+				(value "1.5")
+			)
+			(property
+				(name "LS (nH)")
+				(value "1000")
+			)
+			(property
+				(name "VT (V (AC))")
+				(value "1500")
+			)
+			(property
+				(name "Sheetname")
+				(value "LT8300_Flyback_RevA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LT8300_Flyback_RevA.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "SMT")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*WE-FLYTI*EPQ13_6389_10PINS*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e40c5503-1c65-4376-906f-4fd06e27c579")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP1")
+			(value "TP_VIN")
+			(footprint "TestPoint:TestPoint_Pad_1.5x1.5mm")
+			(description "test point")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_1.5x1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "LT8300_Flyback_RevA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LT8300_Flyback_RevA.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e56c8543-3990-447f-837a-c5205cce1be8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP2")
+			(value "TP_PRI_GND")
+			(footprint "TestPoint:TestPoint_Pad_1.5x1.5mm")
+			(description "test point")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_1.5x1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "LT8300_Flyback_RevA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LT8300_Flyback_RevA.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "99c01999-f3e6-49c8-a6e1-9edcb5e5aee6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP3")
+			(value "TP_SW")
+			(footprint "TestPoint:TestPoint_Pad_1.5x1.5mm")
+			(description "test point")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_1.5x1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "LT8300_Flyback_RevA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LT8300_Flyback_RevA.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d9005abe-427c-49ef-be05-ad18ab09accb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP4")
+			(value "TP_VOUT+")
+			(footprint "TestPoint:TestPoint_Pad_1.5x1.5mm")
+			(description "test point")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_1.5x1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "LT8300_Flyback_RevA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LT8300_Flyback_RevA.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3b42997c-ef59-44fd-9c3f-ee716e5408cc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP5")
+			(value "TP_VOUT-")
+			(footprint "TestPoint:TestPoint_Pad_1.5x1.5mm")
+			(description "test point")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_1.5x1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "LT8300_Flyback_RevA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LT8300_Flyback_RevA.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a8264210-7d6e-4106-ab6d-ec3f3cefc942")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "LT8300")
+			(footprint "Package_SO:MSOP-8-1EP_3x3mm_P0.65mm_EP1.5x1.8mm")
+			(fields
+				(field
+					(name "Value2") "LT8300")
+				(field
+					(name "Sim.Device") "SUBCKT")
+				(field
+					(name "Sim.Params") "model=\"LT8300\"")
+				(field
+					(name "Footprint") "Package_SO:MSOP-8-1EP_3x3mm_P0.65mm_EP1.5x1.8mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "ltspice")
+				(part "PowerProducts/LT8300")
+				(description "")
+			)
+			(property
+				(name "Value2")
+				(value "LT8300")
+			)
+			(property
+				(name "Sim.Device")
+				(value "SUBCKT")
+			)
+			(property
+				(name "Sim.Params")
+				(value "model=\"LT8300\"")
+			)
+			(property
+				(name "Sheetname")
+				(value "LT8300_Flyback_RevA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "LT8300_Flyback_RevA.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a5ffb1f5-bebb-4fb9-a2ca-22b70f1741f6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector")
+			(part "TestPoint")
+			(description "test point")
+			(footprints
+				(fp "Pin*")
+				(fp "Test*")
+			)
+			(fields
+				(field
+					(name "Reference") "TP")
+				(field
+					(name "Value") "TestPoint")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x02")
+			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x02")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "L")
+			(description "Inductor")
+			(footprints
+				(fp "Choke_*")
+				(fp "*Coil*")
+				(fp "Inductor_*")
+				(fp "L_*")
+			)
+			(fields
+				(field
+					(name "Reference") "L")
+				(field
+					(name "Value") "L")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Inductor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Transformer_Wurth_WE-FLYTI")
+			(part "EPQ13_6389_10PINS_750318525")
+			(description "Flyback Transformers")
+			(docs "https://www.we-online.com/catalog/datasheet/750318525.pdf?ki")
+			(footprints
+				(fp "*WE-FLYTI*EPQ13_6389_10PINS*")
+			)
+			(fields
+				(field
+					(name "Reference") "T")
+				(field
+					(name "Value") "EPQ13_6389_10PINS_750318525")
+				(field
+					(name "Footprint") "Transformer_SMD_Wurth:T_Wurth_WE-FLYTI-EPQ13_6389_10PINS")
+				(field
+					(name "Datasheet") "https://www.we-online.com/catalog/datasheet/750318525.pdf?ki")
+				(field
+					(name "Description") "Flyback Transformers")
+				(field
+					(name "Manufacturer") "Wurth Elektronik")
+				(field
+					(name "Manufacturer URL") "https://www.we-online.com")
+				(field
+					(name "Created Date") "20251224")
+				(field
+					(name "Series") "WE-FLYTI")
+				(field
+					(name "Part Number") "750318525")
+				(field
+					(name "Size") "EPQ13_6389_10PINS")
+				(field
+					(name "Mounting Technology") "SMT")
+				(field
+					(name "VIN") "36 - 57 V (DC)")
+				(field
+					(name "VOut1 (V)") "5.0")
+				(field
+					(name "IOut1 (mA)") "2400")
+				(field
+					(name "VOut2 (V)") "–")
+				(field
+					(name "IOut2 (mA)") "–")
+				(field
+					(name "VOut3 (V)") "–")
+				(field
+					(name "IOut3 (mA)") "–")
+				(field
+					(name "Vaux (V)") "10.5")
+				(field
+					(name "L (uH)") "150.0")
+				(field
+					(name "n") "6:1:1:2.25")
+				(field
+					(name "ISAT (A)") "1.5")
+				(field
+					(name "LS (nH)") "1000")
+				(field
+					(name "VT (V (AC))") "1500")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "6")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "7")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "8")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "9")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "10")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "ltspice")
+			(part "PowerProducts/LT8300")
+			(fields
+				(field
+					(name "Reference")
+				)
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "EN/UVLO")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "RFB")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "SW")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Vin")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "ltspice")
+			(part "cap")
+			(fields
+				(field
+					(name "Reference")
+				)
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "ltspice")
+			(part "diode")
+			(fields
+				(field
+					(name "Reference")
+				)
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "+")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "-")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "ltspice")
+			(part "res")
+			(fields
+				(field
+					(name "Reference")
+				)
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "ltspice")
+			(part "schottky")
+			(fields
+				(field
+					(name "Reference") "D1")
+				(field
+					(name "Value") "MBRS1100")
+				(field
+					(name "Footprint") "Diode_SMD:D_SMB")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Sim.Device") "SPICE")
+				(field
+					(name "Sim.Params") "model=\"MBRS1100\"")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "-")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "+")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
+		)
+		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "IN")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "CSNUB1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "RSNUB1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "T1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "Net-(D1-+)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "+_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "T1")
+				(pin "7")
+				(pinfunction "7_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "T1")
+				(pin "8")
+				(pinfunction "8_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "Net-(L_EMI_1-Pad2)")
+			(class "Default")
+			(node
+				(ref "L_EMI_1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "T1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "Net-(U1-EN{slash}UVLO)")
+			(class "Default")
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "EN/UVLO_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "Net-(U1-RFB)")
+			(class "Default")
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "RFB_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "PRI_GND")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "SEC_GND")
+			(class "Default")
+			(node
+				(ref "C3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "RLOAD1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "T1")
+				(pin "10")
+				(pinfunction "10_10")
+				(pintype "passive")
+			)
+			(node
+				(ref "T1")
+				(pin "9")
+				(pinfunction "9_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP5")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "SW")
+			(class "Default")
+			(node
+				(ref "DSNUB1")
+				(pin "1")
+				(pinfunction "+_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "L_EMI_1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "SW_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "VOUT+")
+			(class "Default")
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "-_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "RLOAD1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP4")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "Vsnub")
+			(class "Default")
+			(node
+				(ref "CSNUB1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "DSNUB1")
+				(pin "2")
+				(pinfunction "-_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "RSNUB1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "Vin_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "unconnected-(T1-Pad3)")
+			(class "Default")
+			(node
+				(ref "T1")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "12")
+			(name "unconnected-(T1-Pad4)")
+			(class "Default")
+			(node
+				(ref "T1")
+				(pin "4")
+				(pinfunction "4_4")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "13")
+			(name "unconnected-(T1-Pad5)")
+			(class "Default")
+			(node
+				(ref "T1")
+				(pin "5")
+				(pinfunction "5_5")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "14")
+			(name "unconnected-(T1-Pad6)")
+			(class "Default")
+			(node
+				(ref "T1")
+				(pin "6")
+				(pinfunction "6_6")
+				(pintype "passive+no_connect")
+			)
+		)
+	)
+)

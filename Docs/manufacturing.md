@@ -14,7 +14,7 @@
 
 ## Parts
 
-[`production/LT8300_Flyback_JLCPCB_BOM.csv`](../production/LT8300_Flyback_JLCPCB_BOM.csv) lists every part with its JLCPCB number. TP1, TP2, TP4 and TP5 are bare pads, so they are left out.
+[`LT8300_Flyback_JLCPCB_BOM.csv`](../Design%20Files/production/LT8300_Flyback_JLCPCB_BOM.csv) lists every part with its JLCPCB number. TP1, TP2, TP4 and TP5 are bare pads, so they are left out.
 
 **T1 (C17294852) was out of stock at JLCPCB on 30 December 2026.** Either pre-order it there, or buy it from a distributor and solder it by hand.
 
