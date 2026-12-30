@@ -20,6 +20,7 @@
 
 ## Checks before ordering
 
+- [ ] J1's labels match its screws: `PRI_GND` at the top, `IN` at the bottom
 - [ ] DRC passes with no errors and no unconnected items
 - [ ] Gerbers and drill files come from the same export
 - [ ] The preview shows 2 layers and about 65.4 × 25.6 mm

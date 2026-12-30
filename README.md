@@ -2,7 +2,11 @@
 
 A 2-layer, isolated DC-DC converter that turns a 12–50 V input into 5 V. The output is electrically separate from the input: energy crosses through a transformer, and the LT8300 regulates the output from the primary side, so no optocoupler is needed.
 
-**Status:** design complete, not yet built or tested. The performance figures below are calculated, not measured.
+**Status:** final checks before manufacture. Not yet built or tested, so the performance figures below are calculated, not measured.
+
+> **Known issue:** in the current PCB file, the `PRI_GND` text is beside the `IN` screw on J1. Connecting an input by that label would reverse the supply. Follow the [Connections](#connections) table. Gerbers will be added once the label is corrected.
+
+![Schematic](images/schematic.png)
 
 ## Specification
 
@@ -37,7 +41,7 @@ The two grounds, `PRI_GND` and `SEC_GND`, are never connected on the board.
 | J2 (output) | Top | `VOUT+`, +5 V |
 | J2 (output) | Bottom | `SEC_GND` |
 
-The `VOUT` text on the board names the whole connector, not the screw beside it. Check polarity with a multimeter before connecting a load.
+Check polarity with a multimeter before connecting a load.
 
 Test points: TP1 `IN`, TP2 `PRI_GND`, TP4 `VOUT+`, TP5 `SEC_GND`. There is no TP3.
 
@@ -48,6 +52,15 @@ Test points: TP1 `IN`, TP2 `PRI_GND`, TP4 `VOUT+`, TP5 `SEC_GND`. There is no TP
 - [Manufacturing](docs/manufacturing.md): JLCPCB settings, parts and checks
 - [Changelog](docs/changelog.md): what changed from Rev A and why
 
+## Repository structure
+
+| Folder | Contents |
+|---|---|
+| `kicad/` | KiCad project, schematic and PCB, with the custom T1 symbol and footprint in `libraries/` |
+| `production/` | BOM with JLCPCB part numbers |
+| `docs/` | Design documentation and the [schematic PDF](docs/schematic.pdf) |
+| `images/` | Schematic image and silkscreen logo |
+
 ## Tools
 
-Designed in KiCad 10. See [LICENSE](LICENSE) for terms of use.
+Designed in KiCad 10. Open `kicad/LT8300 Flyback Converter.kicad_pro`. See [LICENSE](LICENSE) for terms of use.
